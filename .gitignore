@@ -10,6 +10,5 @@ coverage/
 docs/
 PROJECT.md
 HANDOFF.md
-CLAUDE.md
 # GSD planning docs are local-only
 /.planning/
